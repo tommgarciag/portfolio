@@ -1,4 +1,5 @@
 import { Section } from "./Section";
+import { hobbies } from "../data"
 
 export function Sidebar() {
     return (
@@ -42,10 +43,9 @@ export function Sidebar() {
 
             <Section id="hobbies" title="Hobbies">
                 <ul className="tags">
-                <li className="tag tag--light">Programación</li>
-                <li className="tag tag--light">Tecnología</li>
-                <li className="tag tag--light">Ajedrez</li>
-                <li className="tag tag--light">Gym</li>
+                    {hobbies.map((hobby) =>
+                        <li key={hobby} className="tag tag--light">{hobby}</li>
+                    )}
                 </ul>
             </Section>
 

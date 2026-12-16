@@ -1,4 +1,5 @@
 import { Section } from "./Section";
+import { skills } from "../data"
 
 export function MainContent() {
     return (
@@ -65,25 +66,10 @@ export function MainContent() {
 
             <Section id="skills" title="Tecnologías">
                 <ul className="tags">
-                <li className="tag">GE iFIX 5.8</li>
-                <li className="tag">Historian</li>
-                <li className="tag">Python</li>
-                <li className="tag">JavaScript</li>
-                <li className="tag">React</li>
-                <li className="tag">HTML</li>
-                <li className="tag">CSS</li>
-                <li className="tag">SQL</li>
-                <li className="tag">Java</li>
-                <li className="tag">Spring Boot</li>
-                <li className="tag">Hibernate</li>
-                <li className="tag">Git</li>
-                <li className="tag">GitLab</li>
-                <li className="tag">GitHub</li>
-                <li className="tag">CI/CD</li>
-                <li className="tag">AWS</li>
-                <li className="tag">Postman</li>
-                <li className="tag">Jest</li>
-                <li className="tag">Scrum</li>
+                    {skills.map((skill) => 
+                        <li key={skill} className="tag">{skill}</li>                    
+                    )}
+
                 </ul>
             </Section>
 
