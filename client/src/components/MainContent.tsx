@@ -1,5 +1,6 @@
 import { Section } from "./Section";
-import { skills } from "../data"
+import { Timeline } from "./Timeline";
+import { skills, experience, education } from "../data"
 
 export function MainContent() {
     return (
@@ -13,55 +14,11 @@ export function MainContent() {
             </Section>
 
             <Section id="experience" title="Experiencia laboral">
-                <ol className="timeline">
-                <li className="timeline__item">
-                    <div className="timeline__header">
-                    <h3>Mantenimiento de aplicaciones HMI/SCADA</h3>
-                    <span className="badge">Actual</span>
-                    </div>
-                    <p className="muted">SEIP - Innovision S.A. · Comodoro Rivadavia · Enero 2022 – Actualidad</p>
-                    <p>
-                    Mantenimiento de aplicaciones HMI/SCADA y de servidores, modificaciones y desarrollo de
-                    pantallas, y trabajos en la base de datos de proceso. Uso Proficy HMI/SCADA - iFIX 5.8 de GE.
-                    </p>
-                </li>
-                <li className="timeline__item">
-                    <h3>Ejecutivo de ventas</h3>
-                    <p className="muted">AEG Soluciones Tecnológicas · Comodoro Rivadavia</p>
-                </li>
-                <li className="timeline__item">
-                    <h3>Operario en línea de montaje</h3>
-                    <p className="muted">ProGlove - Workaround GmbH · Alemania · 2018 – 2019</p>
-                </li>
-                <li className="timeline__item">
-                    <h3>Instrumentista calibrador</h3>
-                    <p className="muted">Instrumental CR · Comodoro Rivadavia</p>
-                </li>
-                </ol>
+                <Timeline items={experience} />
             </Section>
 
             <Section id="education" title="Formación">
-                <ol className="timeline">
-                <li className="timeline__item">
-                    <h3>Certified Tech Developer (Professional Developer)</h3>
-                    <p className="muted">Digital House · 2022</p>
-                </li>
-                <li className="timeline__item">
-                    <h3>Desarrollo Web con Python</h3>
-                    <p className="muted">2021</p>
-                </li>
-                <li className="timeline__item">
-                    <div className="timeline__header">
-                    <h3>Tecnicatura en Mecatrónica</h3>
-                    <span className="badge badge--muted">Incompleta</span>
-                    </div>
-                    <p className="muted">Escuela Manuel Belgrano · Comodoro Rivadavia</p>
-                </li>
-                <li className="timeline__item">
-                    <h3>Bachillerato en Administración de Empresas</h3>
-                    <p className="muted">Abraham Lincoln School · Comodoro Rivadavia</p>
-                </li>
-                </ol>
+                <Timeline items={education} />
             </Section>
 
             <Section id="skills" title="Tecnologías">
